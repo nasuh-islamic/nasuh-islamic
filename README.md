@@ -1,6 +1,6 @@
-<div dir="rtl" align="right">
+<div dir='rtl' align='right'>
 
-<img src="https://yaqeen-psi-six.vercel.app/icons/launcher.png" width="110" alt="نصوح الإسلامي" />
+<img src='https://yaqeen-psi-six.vercel.app/icons/launcher.png' width='110' alt='نصوح الإسلامي' />
 
 # نصوح الإسلامي
 
@@ -18,5 +18,7 @@
 - القرآن الكريم للقراءة والاستماع.
 - أذكار الصباح والمساء وأدعية يومية.
 - واجهة عربية بسيطة، والتطبيق مجاني.
+
+فكرة وإنشاء: عبد الرحمن ربيع
 
 </div>
