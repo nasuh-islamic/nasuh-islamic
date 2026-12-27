@@ -1,16 +1,22 @@
-## Hi there 👋
+<div dir="rtl" align="right">
 
-<!--
-**nasuh-islamic/nasuh-islamic** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="https://yaqeen-psi-six.vercel.app/icons/launcher.png" width="110" alt="نصوح الإسلامي" />
 
-Here are some ideas to get you started:
+# نصوح الإسلامي
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+تطبيق إسلامي للأندرويد يجمع مواقيت الصلاة والأذان والقرآن الكريم والأذكار في مكان واحد.
+
+**الموقع الرسمي:** [yaqeen-psi-six.vercel.app](https://yaqeen-psi-six.vercel.app)
+
+**تحميل التطبيق:** [صفحة التحميل](https://yaqeen-psi-six.vercel.app/get)
+
+---
+
+### ما يقدّمه التطبيق
+
+- مواقيت الصلاة والأذان حسب موقع المستخدم.
+- القرآن الكريم للقراءة والاستماع.
+- أذكار الصباح والمساء وأدعية يومية.
+- واجهة عربية بسيطة، والتطبيق مجاني.
+
+</div>
