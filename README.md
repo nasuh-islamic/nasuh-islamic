@@ -1,14 +1,14 @@
 <div dir='rtl' align='right'>
 
-<img src='https://yaqeen-psi-six.vercel.app/icons/launcher.png' width='110' alt='نصوح الإسلامي' />
+<img src='https://nasuh-islami.vercel.app/icons/launcher.png' width='110' alt='نصوح الإسلامي' />
 
 # نصوح الإسلامي
 
 تطبيق إسلامي للأندرويد يجمع مواقيت الصلاة والأذان والقرآن الكريم والأذكار في مكان واحد.
 
-**الموقع الرسمي:** [yaqeen-psi-six.vercel.app](https://yaqeen-psi-six.vercel.app)
+**الموقع الرسمي:** [nasuh-islami.vercel.app](https://nasuh-islami.vercel.app)
 
-**تحميل التطبيق:** [صفحة التحميل](https://yaqeen-psi-six.vercel.app/get)
+**تحميل التطبيق:** [صفحة التحميل](https://nasuh-islami.vercel.app/get)
 
 ---
 
@@ -18,6 +18,13 @@
 - القرآن الكريم للقراءة والاستماع.
 - أذكار الصباح والمساء وأدعية يومية.
 - واجهة عربية بسيطة، والتطبيق مجاني.
+
+### المطوّر
+
+**مهندس البرمجيات عبد الرحمن ربيع** — صاحب تطبيق نصوح الإسلامي ومطوّره.
+
+- صفحة المطوّر: [nasuh-islami.vercel.app/developer.html](https://nasuh-islami.vercel.app/developer.html)
+- الإيميل: nasuh.islamic@gmail.com
 
 فكرة وإنشاء: عبد الرحمن ربيع
 
